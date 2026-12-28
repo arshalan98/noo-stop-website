@@ -7,6 +7,11 @@ const nextConfig = {
         hostname: "pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        pathname: "/**",
+      },
     ],
   },
 

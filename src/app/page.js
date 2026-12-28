@@ -111,7 +111,7 @@ export default function Home() {
         <section className="relative w-full overflow-hidden lg:h-[580px]">
           {/* Desktop Image */}
           <Image
-            src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/hero.png"
+            src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475674/hero.webp"
             alt="Noo Stop Zeera"
             width={1920}
             height={1080}
@@ -122,7 +122,7 @@ export default function Home() {
 
           {/* Mobile + Tablet Image */}
           <Image
-            src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/mobile-hero.png"
+            src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475673/Noo_stop_mobile-hero.png"
             alt="Noo Stop Zeera"
             width={1920}
             height={1080}
@@ -270,7 +270,7 @@ export default function Home() {
             </svg>
 
             <Image
-              src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/noo-stop-zeera-drink-glass.png"
+              src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475662/Noo_stop_noo-stop-zeera-drink-glass.png"
               alt="Noo Stop Zeera refreshing drink"
               width={1000}
               height={1000}
@@ -285,8 +285,7 @@ export default function Home() {
             {/* Background */}
             <Image
               className=" w-full md:w-[100vw] h-auto"
-              src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/noo-stop-zeera-bottle-splash.png"
-              alt="noo-stop-zeera-bottle-splash"
+              src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475667/Noo_stop_noo-stop-zeera-bottle-splash.png"
               width={1000}
               height={1000}
               loading="eager"
@@ -461,7 +460,7 @@ export default function Home() {
           {/* RIGHT STORE IMAGE */}
           <div className="relative flex w-full right-16 top-6 md:top-0 md:right-0 items-end justify-center overflow-visible pt-5 md:w-[25%] md:justify-end md:pt-0 lg:w-[20%]">
             <Image
-              src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/store.png"
+              src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475670/Noo_stop_store.png"
               alt="Noo Stop retail partnership store"
               width={400}
               height={400}

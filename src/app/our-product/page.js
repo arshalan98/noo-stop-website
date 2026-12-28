@@ -149,7 +149,7 @@ const page = () => {
         <section className="relative w-full overflow-hidden lg:h-[580px]">
           {/* Desktop Background */}
           <Image
-            src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/noo-stop-zeera-product-hero.png"
+            src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475672/Noo_stop_noo-stop-zeera-product-hero.png"
             alt="Noo Stop Zeera"
             width={1920}
             height={1080}
@@ -160,7 +160,7 @@ const page = () => {
 
           {/* Mobile + Tablet Background */}
           <Image
-            src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/mobile-hero.png"
+            src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475673/Noo_stop_mobile-hero.png"
             alt="Noo Stop Zeera"
             width={1920}
             height={1080}
@@ -314,7 +314,7 @@ const page = () => {
                 </div>
 
                 <Image
-                  src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/zeera-with-leaf.png"
+                  src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475671/Noo_stop_zeera-with-leaf.png"
                   alt="Zeera seeds and green leaf"
                   width={500}
                   height={500}
@@ -390,7 +390,7 @@ const page = () => {
                 {/* Front View */}
                 <div className="flex flex-col items-center justify-between rounded-xl border border-[#123D24]/15 bg-white/40 px-2 pt-4 pb-2">
                   <Image
-                    src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/noo-stop-zeera-bottle-cutout.png"
+                    src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475664/Noo_stop_noo-stop-zeera-bottle-cutout.png"
                     alt="Noo Stop Zeera Bottle Front View"
                     width={300}
                     height={400}
@@ -406,7 +406,7 @@ const page = () => {
                 {/* Back View */}
                 <div className="flex flex-col items-center justify-between rounded-xl border border-[#123D24]/15 bg-white/40 px-2 pt-4 pb-2">
                   <Image
-                    src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/Noo_Stop_Zeera_Back_label_Bottle.png"
+                    src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475681/Noo_stop_Noo_Stop_Zeera_Back_label_Bottle.png"
                     alt="Noo Stop Zeera Bottle Back View Placeholder"
                     width={300}
                     height={400}
@@ -522,7 +522,7 @@ const page = () => {
               {/* LEFT IMAGE */}
               <div className="flex w-full justify-start lg:w-auto  ">
                 <Image
-                  src="https://pub-eca4de83e2b44d3d8ef0ecb6fada2a54.r2.dev/Noo%20stop/noo-stop-zeera-footer-cta-splash.png"
+                  src="https://res.cloudinary.com/m7lfetrd/image/upload/v1798475673/Noo_stop_noo-stop-zeera-footer-cta-splash.png"
                   alt="Noo Stop Zeera Bottle Splash"
                   width={320}
                   height={220}
